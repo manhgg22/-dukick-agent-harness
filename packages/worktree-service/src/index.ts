@@ -1,0 +1,1 @@
+export { WorktreeService, type CreateWorktreeOptions, type WorktreeInfo } from './worktree-service.js';

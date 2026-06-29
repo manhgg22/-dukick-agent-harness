@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+.harness/
+.harness-test/
+scratch-test-repo/
+scratch-smoke.mjs
+# runtime: worktrees, logs, store
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+coverage/
+*.tsbuildinfo

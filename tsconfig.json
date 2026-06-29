@@ -1,0 +1,15 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/shared" },
+    { "path": "./packages/task-queue" },
+    { "path": "./packages/worktree-service" },
+    { "path": "./packages/terminal-service" },
+    { "path": "./packages/review-service" },
+    { "path": "./packages/sandbox-service" },
+    { "path": "./packages/workflow-service" },
+    { "path": "./packages/orchestrator" },
+    { "path": "./apps/api" },
+    { "path": "./apps/ui" }
+  ]
+}
